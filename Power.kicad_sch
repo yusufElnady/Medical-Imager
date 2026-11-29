@@ -4387,16 +4387,6 @@
 		)
 		(uuid "3cbe28a2-0710-4fc1-8a7f-1b62489e37c1")
 	)
-	(text "= 52 + 48 + 10 + 8 = 120 mA"
-		(exclude_from_sim no)
-		(at 369.57 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4e520550-eaa5-44c2-8525-4c6c0c616ea2")
-	)
 	(text "HV Supplies (+/- 50/100V)"
 		(exclude_from_sim no)
 		(at 339.852 25.146 0)
@@ -8680,48 +8670,6 @@
 		(uuid "ff3bdf2f-b14e-44ef-a6f7-99e73e4e6701")
 	)
 	(image
-		(at 332.994 146.05)
-		(scale 1.90887)
-		(uuid "35d5ac12-8fa0-4166-9eb9-976064e42a76")
-		(data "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"
-			"RK5CYII="
-		)
-	)
-	(image
 		(at 99.568 133.858)
 		(scale 0.89041)
 		(uuid "5317dad8-95cf-4c96-a0ff-75588ed0fcad")
@@ -10857,7 +10805,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3K"
 			(at 167.64 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10890,7 +10838,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3K 0402"
 			(at 165.1 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11174,7 +11122,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3K"
 			(at 302.006 144.526 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11207,7 +11155,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3K 0402"
 			(at 304.8 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -14231,7 +14179,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3K"
 			(at 362.204 106.426 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14264,7 +14212,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3K 0402"
 			(at 359.41 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16596,7 +16544,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3K"
 			(at 295.656 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16629,7 +16577,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3K 0402"
 			(at 298.45 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18432,7 +18380,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3K"
 			(at 26.416 191.516 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18465,7 +18413,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3K 0402"
 			(at 29.21 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -22463,7 +22411,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "3.3k"
 			(at 41.656 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22496,7 +22444,7 @@
 				)
 			)
 		)
-		(property "Description" "10K 0402"
+		(property "Description" "3.3k 0402"
 			(at 44.45 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -25004,10 +24952,6 @@
 				)
 			)
 		)
-	)
-	(group ""
-		(uuid "886cf579-f71c-4a2f-9390-0a2836b480fb")
-		(members "35d5ac12-8fa0-4166-9eb9-976064e42a76" "4e520550-eaa5-44c2-8525-4c6c0c616ea2")
 	)
 	(group ""
 		(uuid "f61f1d8c-79a3-4b0f-aae6-00c1bb31a83d")

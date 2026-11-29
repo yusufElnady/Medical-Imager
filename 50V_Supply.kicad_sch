@@ -4290,7 +4290,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "3.3K"
 			(at 53.34 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Description" "100K 0402"
+		(property "Description" "3.3K 0402"
 			(at 50.8 120.65 0)
 			(hide yes)
 			(show_name no)
