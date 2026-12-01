@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -120,7 +120,10 @@
     "files": []
   },
   "schematic": {
-    "hierarchy_collapsed": [],
+    "hierarchy_collapsed": [
+      "/ba161b84-3650-478e-81fe-b4f2d77a0043/",
+      "/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/"
+    ],
     "selection_filter": {
       "graphics": true,
       "images": true,

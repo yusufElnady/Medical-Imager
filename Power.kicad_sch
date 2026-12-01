@@ -12620,7 +12620,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ30A"
+		(property "Value" "SMBJ26A"
 			(at 25.4 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12655,7 +12655,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Description" "600W, 30V, Unidirectional, TVS"
+		(property "Description" "600W, 26V, Unidirectional, TVS"
 			(at 22.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12667,7 +12667,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SMBJ30A_Taiwan_Semiconductor.pdf"
+		(property "DATASHEET_URL" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
 			(at 22.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12703,7 +12703,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MPN" "SMBJ30A"
+		(property "MPN" "SMBJ26A"
 			(at 22.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12739,7 +12739,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/SMBJ30A/taiwan/view-part/"
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/SMBJ26A/taiwan/view-part/"
 			(at 22.86 50.8 0)
 			(hide yes)
 			(show_name no)

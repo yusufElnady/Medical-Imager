@@ -631,16 +631,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 38.1) (xy 119.38 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b92af566-f1bf-4bf9-9c62-8e4ee81837f2")
-	)
-	(wire
-		(pts
 			(xy 50.8 135.89) (xy 63.5 135.89)
 		)
 		(stroke
@@ -691,16 +681,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 38.1) (xy 121.92 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4a7f6a9-a255-41da-b2c6-289c7b8cb130")
-	)
-	(wire
-		(pts
 			(xy 50.8 105.41) (xy 63.5 105.41)
 		)
 		(stroke
@@ -738,16 +718,6 @@
 			(type default)
 		)
 		(uuid "cf572a2d-920b-4766-bf08-09cf27bf5395")
-	)
-	(wire
-		(pts
-			(xy 50.8 143.51) (xy 63.5 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2b1c08d-d970-48e0-9fc4-56e3557827cd")
 	)
 	(wire
 		(pts
@@ -858,16 +828,6 @@
 			(type default)
 		)
 		(uuid "eeec2999-5d6f-44ad-802d-790fb09e0ffb")
-	)
-	(wire
-		(pts
-			(xy 50.8 140.97) (xy 63.5 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0923d07-ac8d-405f-8ff8-643b695fa99f")
 	)
 	(wire
 		(pts
@@ -2565,26 +2525,6 @@
 				(justify right)
 			)
 		)
-		(pin "LCD_RX_AUX" input
-			(at 50.8 143.51 0)
-			(uuid "72abb3a7-af08-4eed-b184-b08f75a58173")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LCD_TX_AUX" output
-			(at 50.8 140.97 0)
-			(uuid "47db24ea-4e3f-4c53-bc6a-c22dd9256682")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "LCD_RX_MAIN" input
 			(at 50.8 138.43 0)
 			(uuid "809d91c8-637a-45af-a360-08eb751184ed")
@@ -3031,7 +2971,7 @@
 				(justify right)
 			)
 		)
-		(pin "PULSER_WAKEUP" input
+		(pin "PULSER_WAKEUP" output
 			(at 165.1 100.33 0)
 			(uuid "3426604f-ffdf-4ef6-b0be-f54a3bf650ec")
 			(effects
@@ -3051,7 +2991,7 @@
 				(justify right)
 			)
 		)
-		(pin "PULSER_RESET" input
+		(pin "PULSER_RESET" output
 			(at 165.1 102.87 0)
 			(uuid "c50c4e9e-45f7-46f6-9de8-19ab97b68f57")
 			(effects
@@ -3341,26 +3281,6 @@
 				(justify right)
 			)
 		)
-		(pin "AFE_3V3_EN" output
-			(at 119.38 44.45 90)
-			(uuid "d2f35122-381c-451a-a012-b46ee600f99b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AFE_1V8_EN" output
-			(at 121.92 44.45 90)
-			(uuid "c07d6e32-e52e-4025-a7da-f3d612e879a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "USB_RESET" output
 			(at 63.5 69.85 180)
 			(uuid "58334ab0-cd39-4f7c-b9d3-e0fe9628e9e1")
@@ -3481,29 +3401,9 @@
 				(justify left)
 			)
 		)
-		(pin "LCD_TX_AUX" input
-			(at 63.5 140.97 180)
-			(uuid "b3e80b0f-f40c-4511-96c3-0a512d55f917")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "LCD_RX_MAIN" output
 			(at 63.5 138.43 180)
 			(uuid "759bbe6b-78e1-41c3-91e1-245b6f8dad1d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LCD_RX_AUX" output
-			(at 63.5 143.51 180)
-			(uuid "8383715e-45cb-40e1-ae59-5fe16dceaa52")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3657,7 +3557,7 @@
 				(justify left)
 			)
 		)
-		(pin "PULSER_WAKEUP" output
+		(pin "PULSER_WAKEUP" input
 			(at 177.8 100.33 180)
 			(uuid "894f764b-6ecc-4aad-ac16-debbede8da3a")
 			(effects
@@ -3727,7 +3627,7 @@
 				(justify left)
 			)
 		)
-		(pin "PULSER_RESET" output
+		(pin "PULSER_RESET" input
 			(at 177.8 102.87 180)
 			(uuid "1a24d26e-61df-4f6f-adf1-ba596fd1cad7")
 			(effects
@@ -4222,26 +4122,6 @@
 		(pin "-5V_EN" input
 			(at 101.6 38.1 270)
 			(uuid "210eb2cb-f35d-438b-9a4d-296fe613a538")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AFE_3V3_EN" input
-			(at 119.38 38.1 270)
-			(uuid "20b84505-f149-42ef-bbd3-65ed677a7465")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "AFE_1V8_EN" input
-			(at 121.92 38.1 270)
-			(uuid "76dadbf7-f782-49f2-8700-ac98fc252fcf")
 			(effects
 				(font
 					(size 1.27 1.27)

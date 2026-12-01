@@ -9934,7 +9934,7 @@
 		(uuid "66d702e5-b50a-48a4-a3ae-b054b04131a9")
 	)
 	(hierarchical_label "PULSER_RESET"
-		(shape output)
+		(shape input)
 		(at 44.45 132.08 180)
 		(effects
 			(font
@@ -10088,7 +10088,7 @@
 		(uuid "ed375e4a-7914-4f25-848b-7e60af68338f")
 	)
 	(hierarchical_label "PULSER_WAKEUP"
-		(shape output)
+		(shape input)
 		(at 44.45 127 180)
 		(effects
 			(font

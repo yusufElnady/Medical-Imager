@@ -7574,6 +7574,10 @@
 		(uuid "ffadd3a5-1255-4d55-8a8f-343825433bb4")
 	)
 	(no_connect
+		(at 134.62 43.18)
+		(uuid "07b20f14-29c2-45c6-a3f9-a2fd276573fa")
+	)
+	(no_connect
 		(at 134.62 139.7)
 		(uuid "086af8d9-aa39-4b91-a884-8e871e8b846d")
 	)
@@ -7586,8 +7590,16 @@
 		(uuid "1c424121-d4a3-45fb-b268-95020eb177f5")
 	)
 	(no_connect
+		(at 76.2 50.8)
+		(uuid "1c645b84-94f5-4845-b2cf-dc5aeb4813ea")
+	)
+	(no_connect
 		(at 134.62 167.64)
 		(uuid "287abdb3-41af-4d0f-8662-8d3e08767211")
+	)
+	(no_connect
+		(at 165.1 45.72)
+		(uuid "29d8d6d6-15d0-428a-a74a-a3fa7b0395dd")
 	)
 	(no_connect
 		(at 134.62 144.78)
@@ -7596,6 +7608,10 @@
 	(no_connect
 		(at 134.62 91.44)
 		(uuid "3cb6feaf-2d7c-43d2-91e9-78bd10d0384e")
+	)
+	(no_connect
+		(at 134.62 48.26)
+		(uuid "426156e8-825c-41ab-9c3c-8cc303f735f5")
 	)
 	(no_connect
 		(at 45.72 154.94)
@@ -7610,6 +7626,10 @@
 		(uuid "501ebc13-9065-4460-b6aa-4a0a64b339c0")
 	)
 	(no_connect
+		(at 134.62 66.04)
+		(uuid "549b8ef5-49c9-46b0-97ef-647cb2e8dcc5")
+	)
+	(no_connect
 		(at 134.62 147.32)
 		(uuid "5a3db87d-a6f8-4ab0-ae84-e46d79f2fa74")
 	)
@@ -7620,6 +7640,10 @@
 	(no_connect
 		(at 165.1 101.6)
 		(uuid "5bbef7bb-1b79-4fac-977a-174ee5c3e625")
+	)
+	(no_connect
+		(at 165.1 58.42)
+		(uuid "5fd0643d-a7d8-4936-8a57-eaefeacd04e1")
 	)
 	(no_connect
 		(at 134.62 165.1)
@@ -7646,6 +7670,10 @@
 		(uuid "75f1256c-8ab5-4014-a248-d2a106b8701e")
 	)
 	(no_connect
+		(at 165.1 53.34)
+		(uuid "794fb599-8c3f-4eb1-bfe8-2ad31c682517")
+	)
+	(no_connect
 		(at 76.2 96.52)
 		(uuid "7a0a22c0-78f2-44ff-9fd0-9060867d70c4")
 	)
@@ -7654,8 +7682,16 @@
 		(uuid "814fdfba-adcd-4ef2-a42c-606d3aad1684")
 	)
 	(no_connect
+		(at 165.1 38.1)
+		(uuid "8152af14-416e-455d-aab0-dbdc815d7015")
+	)
+	(no_connect
 		(at 76.2 88.9)
 		(uuid "87e70044-706e-4ee0-9a9e-d48832fd56ad")
+	)
+	(no_connect
+		(at 134.62 35.56)
+		(uuid "8a76b4bc-cf86-4513-bf5f-f6222ed68cc8")
 	)
 	(no_connect
 		(at 45.72 73.66)
@@ -7670,12 +7706,32 @@
 		(uuid "92b9b0fc-581e-4469-8ffd-b8235ed576af")
 	)
 	(no_connect
+		(at 134.62 33.02)
+		(uuid "97d4a13c-7659-4eb2-91de-4e97dca05b6c")
+	)
+	(no_connect
 		(at 165.1 91.44)
 		(uuid "a31ad87f-e55a-435d-ad4a-e0f163b7b83a")
 	)
 	(no_connect
+		(at 76.2 43.18)
+		(uuid "a3d0d812-9611-4cb2-892b-8dfc0b99065c")
+	)
+	(no_connect
+		(at 165.1 96.52)
+		(uuid "a5b78fc1-dc23-4dfe-9b16-5b499bd5e8ef")
+	)
+	(no_connect
 		(at 45.72 167.64)
 		(uuid "aaae498a-9e9c-4104-bd22-f0cab9e87b2e")
+	)
+	(no_connect
+		(at 134.62 40.64)
+		(uuid "aaafb59a-7f23-4687-a61e-1cd7d96913d7")
+	)
+	(no_connect
+		(at 165.1 60.96)
+		(uuid "ae9fd29f-7ac4-4645-89a6-a75cc87fd80c")
 	)
 	(no_connect
 		(at 76.2 152.4)
@@ -7690,8 +7746,20 @@
 		(uuid "b8a294f0-e87a-4875-8bda-43195cf9c1a0")
 	)
 	(no_connect
+		(at 76.2 45.72)
+		(uuid "bfa92eb7-bb98-4df3-a457-07a3404b51f3")
+	)
+	(no_connect
 		(at 45.72 144.78)
 		(uuid "c02ef71e-9731-4545-a2f5-929362188408")
+	)
+	(no_connect
+		(at 134.62 50.8)
+		(uuid "c39e5743-adf5-4877-b25f-99394b2fe895")
+	)
+	(no_connect
+		(at 165.1 50.8)
+		(uuid "c40d0fce-3625-43be-9174-5afae14420d7")
 	)
 	(no_connect
 		(at 76.2 172.72)
@@ -7704,6 +7772,10 @@
 	(no_connect
 		(at 76.2 162.56)
 		(uuid "d106d869-1ced-436a-8abf-0f87391a2784")
+	)
+	(no_connect
+		(at 76.2 53.34)
+		(uuid "d2cb64fb-3686-4a0c-8859-8732d8b1550a")
 	)
 	(no_connect
 		(at 134.62 93.98)
@@ -7722,12 +7794,20 @@
 		(uuid "d48214c3-f868-477d-99e7-d070393ba99d")
 	)
 	(no_connect
+		(at 165.1 43.18)
+		(uuid "d6ae356c-e779-42fc-bf1f-28f2f39e2e0f")
+	)
+	(no_connect
 		(at 76.2 121.92)
 		(uuid "d7c27233-dcc0-433d-a06a-778d8e86383d")
 	)
 	(no_connect
 		(at 165.1 149.86)
 		(uuid "d96ce882-60f0-4ce9-ae77-c7750251845b")
+	)
+	(no_connect
+		(at 134.62 63.5)
+		(uuid "e557ac18-93a0-4277-a169-27778e8eeeaf")
 	)
 	(no_connect
 		(at 45.72 104.14)
@@ -11994,7 +12074,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 96.52) (xy 181.61 96.52)
+			(xy 165.1 35.56) (xy 181.61 35.56)
 		)
 		(stroke
 			(width 0)
@@ -16812,7 +16892,7 @@
 	)
 	(hierarchical_label "PULSER_SPI_SDOUT"
 		(shape input)
-		(at 181.61 96.52 0)
+		(at 181.61 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17020,7 +17100,7 @@
 		(uuid "545b898d-d56f-45ee-8e4a-02c9f6c308c4")
 	)
 	(hierarchical_label "PULSER_WAKEUP"
-		(shape input)
+		(shape output)
 		(at 181.61 99.06 0)
 		(effects
 			(font
@@ -17053,7 +17133,7 @@
 		(uuid "571b84fd-1f16-46c1-a4de-0a799f5b0d79")
 	)
 	(hierarchical_label "PULSER_RESET"
-		(shape input)
+		(shape output)
 		(at 31.75 116.84 180)
 		(effects
 			(font
