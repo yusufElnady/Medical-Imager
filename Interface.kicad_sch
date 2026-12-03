@@ -24634,7 +24634,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 145.0848 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -27319,7 +27319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "NMOSGSD_SOT-23_TO-236_VIS"
+		(property "Footprint" "SQ2318CES-T1_GE3:NMOSGSD_SOT-23_TO-236_VIS"
 			(at 110.49 238.76 0)
 			(hide yes)
 			(show_name no)

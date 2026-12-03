@@ -19,13 +19,13 @@
     },
     "prototype_zone_fills": false,
     "selection_filter": {
-      "dimensions": false,
+      "dimensions": true,
       "footprints": true,
-      "graphics": false,
-      "keepouts": false,
+      "graphics": true,
+      "keepouts": true,
       "lockedItems": false,
-      "otherItems": false,
-      "pads": false,
+      "otherItems": true,
+      "pads": true,
       "text": true,
       "tracks": true,
       "vias": true,
@@ -55,7 +55,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_555555d5_55555145",
+    "visible_layers": "00000000_00000000_555555d5_75555104",
     "zone_display_mode": 0
   },
   "git": {
@@ -121,8 +121,7 @@
   },
   "schematic": {
     "hierarchy_collapsed": [
-      "/ba161b84-3650-478e-81fe-b4f2d77a0043/",
-      "/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/"
+      "/ba161b84-3650-478e-81fe-b4f2d77a0043/"
     ],
     "selection_filter": {
       "graphics": true,

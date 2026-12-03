@@ -17596,7 +17596,7 @@
 	)
 	(hierarchical_label "EXT_SCLK"
 		(shape output)
-		(at 181.61 129.54 0)
+		(at 181.61 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17640,7 +17640,7 @@
 	)
 	(hierarchical_label "EXT_RESET"
 		(shape output)
-		(at 181.61 127 0)
+		(at 181.61 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)

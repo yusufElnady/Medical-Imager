@@ -6494,7 +6494,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SDO_SMC-2_403AC-B_OSI"
+		(property "Footprint" "MBRS4201T3G:SDO_SMC-2_403AC-B_OSI"
 			(at 212.09 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7859,7 +7859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SDO_SMC-2_403AC-B_OSI"
+		(property "Footprint" "MBRS4201T3G:SDO_SMC-2_403AC-B_OSI"
 			(at 212.09 82.55 0)
 			(hide yes)
 			(show_name no)
