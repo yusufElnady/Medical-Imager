@@ -527,24 +527,27 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TPS54302"
+		(symbol "LMR51635YDDCR:LMR51635YDDCR"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -7.62 6.35 0)
+				(at 0 10.414 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify top)
 				)
 			)
-			(property "Value" "TPS54302"
+			(property "Value" "LMR51635YDDCR"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -552,11 +555,11 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify bottom)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-				(at 1.27 -8.89 0)
+			(property "Footprint" "LMR51635YDDCR:SOP95P280X110-6N"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -564,21 +567,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify bottom)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54302.pdf"
-				(at -7.62 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -589,7 +581,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switching buck converter power-supply voltage regulator emi spread spectrum"
+			(property "Description" "Buck Switching Regulator IC Positive Adjustable 0.8V 1 Output 3.5A SOT-23-6 Thin, TSOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -598,9 +590,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "MANUFACTURER" "Texas Instruments"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -609,9 +602,70 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(symbol "TPS54302_0_1"
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.10mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "LMR51635YDDCR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/LMR51635YDDCR/Texas+Instruments/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "IPC-7351B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "LMR51635YDDCR_0_0"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -623,112 +677,110 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "TPS54302_1_1"
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "FB"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin power_out line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "SW"
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "EN"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
+					(at -12.7 2.54 0)
+					(length 5.08)
 					(name "VIN"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin input line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "FB"
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
+				(pin output line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "SW"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "BOOT"
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "CB"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -866,6 +918,17 @@
 		)
 		(uuid "25ce9da8-ba30-42a5-a56e-4e04c08df36a")
 	)
+	(text "The X variant is used instead of the Y\nvariant used in the 3V3 version since\n1.8v would require an on-time less than\nthe minimum allowed by the Y version,"
+		(exclude_from_sim no)
+		(at 93.98 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80e799ce-3a1d-46f5-aa31-dd10f45c3e02")
+	)
 	(junction
 		(at 209.55 101.6)
 		(diameter 0)
@@ -909,16 +972,16 @@
 		(uuid "4de5e667-7311-475e-aae8-83c9cad1cae9")
 	)
 	(junction
-		(at 146.05 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74cbe8ff-43da-4c24-88bf-d9a7ce024aaa")
-	)
-	(junction
 		(at 203.2 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b302fc2-0f26-4624-80b0-44bbf123bd0a")
+	)
+	(junction
+		(at 146.05 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0143b81-50f6-4675-9abc-2c0ac144da56")
 	)
 	(junction
 		(at 69.85 114.3)
@@ -961,16 +1024,6 @@
 			(type default)
 		)
 		(uuid "1587b214-7a7c-4424-808c-65a401683abe")
-	)
-	(wire
-		(pts
-			(xy 139.7 91.44) (xy 132.08 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a69c6be-386f-4e1a-a1a5-c91288236a04")
 	)
 	(wire
 		(pts
@@ -1084,6 +1137,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 91.44) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e21cf4-8a5d-4e68-aabf-171fef8a2ae2")
+	)
+	(wire
+		(pts
 			(xy 228.6 101.6) (xy 215.9 101.6)
 		)
 		(stroke
@@ -1104,7 +1167,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 101.6) (xy 121.92 104.14)
+			(xy 120.65 104.14) (xy 120.65 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1121,6 +1184,16 @@
 			(type default)
 		)
 		(uuid "51177976-5155-4ee0-9235-25c650a82a2b")
+	)
+	(wire
+		(pts
+			(xy 101.6 91.44) (xy 107.95 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4d6a94-3d45-499d-9510-c8a450e76efb")
 	)
 	(wire
 		(pts
@@ -1154,6 +1227,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 96.52) (xy 146.05 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78ff6dee-7cca-4a8c-a80d-0a078dd6dbbd")
+	)
+	(wire
+		(pts
 			(xy 139.7 78.74) (xy 139.7 76.2)
 		)
 		(stroke
@@ -1171,6 +1254,16 @@
 			(type default)
 		)
 		(uuid "8021bf1c-2038-4131-8ae2-fd554eb895d9")
+	)
+	(wire
+		(pts
+			(xy 133.35 93.98) (xy 146.05 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a8ad6c-4c40-46de-b0e9-a1fb0a4d2d85")
 	)
 	(wire
 		(pts
@@ -1244,16 +1337,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 96.52) (xy 146.05 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa02066e-5be9-4e2b-bc0e-20917542dd4b")
-	)
-	(wire
-		(pts
 			(xy 63.5 111.76) (xy 63.5 114.3)
 		)
 		(stroke
@@ -1304,16 +1387,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 93.98) (xy 146.05 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9ab3b60-6911-41ab-b3a1-cf4b0fcd6367")
-	)
-	(wire
-		(pts
 			(xy 146.05 96.52) (xy 146.05 107.95)
 		)
 		(stroke
@@ -1344,13 +1417,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 96.52) (xy 111.76 96.52)
+			(xy 101.6 96.52) (xy 107.95 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9eaad18-1c72-4e3c-840c-784d7fdacbe6")
+		(uuid "e06502ef-de2b-4def-af55-55385597b1ba")
 	)
 	(wire
 		(pts
@@ -1361,16 +1434,6 @@
 			(type default)
 		)
 		(uuid "e5f353dd-46e7-4cbb-af56-856e8f7f955a")
-	)
-	(wire
-		(pts
-			(xy 106.68 91.44) (xy 111.76 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e900e1a5-7492-4cad-8464-9807cd04e707")
 	)
 	(wire
 		(pts
@@ -1434,7 +1497,7 @@
 	)
 	(hierarchical_label "Input_Voltage"
 		(shape input)
-		(at 106.68 91.44 180)
+		(at 101.6 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1488,8 +1551,8 @@
 		(uuid "f060ee14-efc6-49e0-873d-032ca0590cd9")
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54302")
-		(at 121.92 93.98 0)
+		(lib_id "LMR51635YDDCR:LMR51635YDDCR")
+		(at 120.65 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1498,9 +1561,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "10695b7b-78e1-4da5-9340-b0d8b7eb51b6")
+		(uuid "01739d14-289b-414b-9220-58a0d1ab7745")
 		(property "Reference" "U1301"
-			(at 121.92 83.82 0)
+			(at 120.65 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1509,8 +1572,8 @@
 				)
 			)
 		)
-		(property "Value" "TPS54302"
-			(at 121.92 86.36 0)
+		(property "Value" "LMR51635XDDCR"
+			(at 120.65 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1519,8 +1582,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 123.19 102.87 0)
+		(property "Footprint" "LMR51635YDDCR:SOP95P280X110-6N"
+			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1528,22 +1591,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54302.pdf"
-			(at 114.3 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
-			(at 121.92 93.98 0)
+		(property "Datasheet" ""
+			(at 120.65 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1553,23 +1605,107 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "1a4c0195-bd4f-4a4f-972f-f77b6cbeb31d")
+		(property "Description" "Buck Switching Regulator IC Positive Adjustable 0.8V 1 Output 3.5A SOT-23-6 Thin, TSOT-23-6"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "2"
-			(uuid "3071639a-bbf1-44fc-b75b-b36485035d5d")
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "1"
-			(uuid "18103f93-9c4b-4643-aa1a-47ddb1d0bd98")
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.10mm"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "3"
-			(uuid "32db2931-de3d-48d3-abc1-55f021101438")
+		(property "MPN" "LMR51635XDDCR"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
-		(pin "5"
-			(uuid "ac955fc8-97e1-4982-a175-d3a01c88e11d")
+		(property "PARTREV" "B"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/LMR51635YDDCR/Texas+Instruments/view-part/"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 120.65 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "6"
-			(uuid "dcf4ca66-ecd9-44c7-85e4-fdc13d97bdb0")
+			(uuid "49dfd7a9-2eb3-4db4-9c6f-b337744bdca6")
+		)
+		(pin "3"
+			(uuid "0b55e0bc-ee2f-4ace-9b96-09abd5807ccd")
+		)
+		(pin "1"
+			(uuid "b4c5b693-9672-4a03-8c85-a19a481c80ae")
+		)
+		(pin "5"
+			(uuid "0b4ceb95-f9f4-4cfe-b100-015eb299705c")
+		)
+		(pin "4"
+			(uuid "2fe4fefd-42c3-49bb-8a23-acd8837d9056")
+		)
+		(pin "2"
+			(uuid "85bffa5d-c3af-402e-93b2-03976c5f0a90")
 		)
 		(instances
 			(project "MedicalImager"
@@ -1586,7 +1722,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 104.14 0)
+		(at 120.65 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1597,7 +1733,7 @@
 		(fields_autoplaced yes)
 		(uuid "18a82f5d-72d3-4720-8479-9c226224b806")
 		(property "Reference" "#PWR01302"
-			(at 121.92 110.49 0)
+			(at 120.65 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1744,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 109.22 0)
+			(at 120.65 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1618,7 +1754,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 104.14 0)
+			(at 120.65 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1629,7 +1765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 104.14 0)
+			(at 120.65 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1640,7 +1776,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 104.14 0)
+			(at 120.65 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
