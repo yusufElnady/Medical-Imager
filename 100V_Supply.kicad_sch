@@ -2050,6 +2050,16 @@
 		)
 		(uuid "5fb19cbf-081f-4624-8194-b3f6f1ce0cfb")
 	)
+	(text "For balancing"
+		(exclude_from_sim no)
+		(at 195.58 142.494 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "61bd6142-8c60-46d9-bf14-969389bc11b1")
+	)
 	(text "n = 0.88"
 		(exclude_from_sim no)
 		(at 22.86 34.29 0)
@@ -2142,12 +2152,6 @@
 		(uuid "43e229a2-54c8-4bc8-a8ac-33156ab7737d")
 	)
 	(junction
-		(at 101.6 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "47610d84-453b-48a0-bad4-0a2e53103d32")
-	)
-	(junction
 		(at 254 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2200,18 +2204,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83c28937-db36-409c-807e-9dc912526438")
-	)
-	(junction
-		(at 50.8 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2594a93-4255-4528-a242-f9c5ded8f41a")
-	)
-	(junction
-		(at 101.6 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ab1bf119-52b8-4c27-b73d-ec3466064972")
 	)
 	(junction
 		(at 88.9 127)
@@ -2489,6 +2481,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 130.81) (xy 190.5 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f5ee90e-067a-4583-83a5-b9b8d7d914d3")
+	)
+	(wire
+		(pts
 			(xy 245.11 107.95) (xy 254 107.95)
 		)
 		(stroke
@@ -2639,16 +2641,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 78.74) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6026a86a-3eff-4f15-9b7e-eb154d87422c")
-	)
-	(wire
-		(pts
 			(xy 186.69 82.55) (xy 184.15 82.55)
 		)
 		(stroke
@@ -2666,16 +2658,6 @@
 			(type default)
 		)
 		(uuid "634b41e9-26f2-4cd1-a572-76ea70885ea4")
-	)
-	(wire
-		(pts
-			(xy 101.6 78.74) (xy 109.22 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65e1eae1-297e-4629-812a-e713ef28b7a5")
 	)
 	(wire
 		(pts
@@ -2706,16 +2688,6 @@
 			(type default)
 		)
 		(uuid "717fd2ac-4e6d-4624-b48b-0558a995356e")
-	)
-	(wire
-		(pts
-			(xy 101.6 57.15) (xy 101.6 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7834f15a-6b6f-4be1-8020-b83ddc656bb6")
 	)
 	(wire
 		(pts
@@ -2829,16 +2801,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 81.28) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90fa03fc-17fc-4425-be9b-0c85e7e63635")
-	)
-	(wire
-		(pts
 			(xy 166.37 57.15) (xy 166.37 63.5)
 		)
 		(stroke
@@ -2849,7 +2811,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 57.15) (xy 123.19 57.15)
+			(xy 114.3 57.15) (xy 123.19 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2959,13 +2921,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 57.15) (xy 101.6 78.74)
+			(xy 190.5 120.65) (xy 190.5 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a75e7c6d-fa8a-4491-870e-068de0197a80")
+		(uuid "aaf247b9-56cf-4d3f-88bd-282c9e89a289")
 	)
 	(wire
 		(pts
@@ -3029,7 +2991,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 85.09) (xy 50.8 78.74)
+			(xy 50.8 85.09) (xy 50.8 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3129,7 +3091,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 85.09) (xy 38.1 78.74)
+			(xy 38.1 85.09) (xy 38.1 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3146,6 +3108,16 @@
 			(type default)
 		)
 		(uuid "d235e86f-1d87-40c9-855c-3130bd898de0")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d52602d0-f736-4cc9-9416-7b0a033506fc")
 	)
 	(wire
 		(pts
@@ -4026,88 +3998,6 @@
 		)
 	)
 	(image
-		(at 87.63 82.55)
-		(uuid "cd184fba-4158-49a7-bf77-15f9a5fc1c4f")
-		(data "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"
-			"+SR9eTHEAAAAAElFTkSuQmCC"
-		)
-	)
-	(image
 		(at 39.116 19.05)
 		(uuid "e7f45737-f248-4ba0-8d29-c2b3a4be149a")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAdoAAABTCAIAAAC3TlFcAAAAA3NCSVQICAjb4U/gAAAYLElEQVR4"
@@ -4476,6 +4366,88 @@
 		(uuid "b0b327b4-7d4b-4e73-8ae6-482292fd3253")
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 190.5 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a5d089e-3997-4072-ba01-0de41721f399")
+		(property "Reference" "R1607"
+			(at 193.04 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 193.04 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 191.516 127.254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100K 0402 0.1% <=25ppm"
+			(at 190.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb7a6a8b-8315-412c-9797-1a568f7aa1e7")
+		)
+		(pin "2"
+			(uuid "743f7965-f54e-4b98-b9f1-449602964ff3")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "R1607")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 254 69.85 0)
 		(unit 1)
@@ -4557,6 +4529,163 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 101.6 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "177a9409-89f6-4c2f-9112-b0d35c425e8c")
+		(property "Reference" "#PWR01618"
+			(at 105.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100V_VCC"
+			(at 97.79 81.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"100V_VCC\""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cc01b13-ffc6-482e-b035-33f485a4ebaf")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01618")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 101.6 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17b904d8-16b2-412f-ae72-ee88bf1c6ad7")
+		(property "Reference" "#PWR01616"
+			(at 105.41 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC_MAIN"
+			(at 100.33 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b47ae3e-eedd-40ff-b405-1c811011e38c")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01616")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 50.8 127 0)
 		(unit 1)
@@ -4629,6 +4758,88 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
 					(reference "#PWR01603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ba12910-0515-436d-ae3e-6f3b2cf21804")
+		(property "Reference" "C1602"
+			(at 46.99 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 46.99 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 49.8348 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF 0402 50V"
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a78bb471-d814-4e52-b1f8-6aa04fb767e5")
+		)
+		(pin "2"
+			(uuid "3197a66f-e771-4d89-9855-6e48160963ba")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "C1602")
 					(unit 1)
 				)
 			)
@@ -5063,7 +5274,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10nF"
 			(at 34.29 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5074,7 +5285,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 37.1348 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5096,7 +5307,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 0805 50V"
+		(property "Description" "10nF 0402 50V"
 			(at 38.1 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5598,88 +5809,6 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
 					(reference "C1606")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 50.8 88.9 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "587abebd-f3f9-45f2-b0d8-71de361d44f6")
-		(property "Reference" "C1602"
-			(at 46.99 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 46.99 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 49.8348 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 0805 50V"
-			(at 50.8 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "939a1836-1fc4-4318-b60e-b715349d713a")
-		)
-		(pin "2"
-			(uuid "162ec3d5-0572-47f7-bede-8a56b9c58f6b")
-		)
-		(instances
-			(project "MedicalImager"
-				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
-					(reference "C1602")
 					(unit 1)
 				)
 			)
@@ -6277,6 +6406,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 190.5 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "700c7943-15f4-42ed-828a-0b14ce7b4581")
+		(property "Reference" "#PWR01621"
+			(at 190.5 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ad7b17c-b994-4314-ae4e-2b8cea5a8047")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01621")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 190.5 82.55 90)
 		(unit 1)
@@ -6592,6 +6799,84 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
 					(reference "R1604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 50.8 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83e51d6e-7c0c-44b9-9ba5-5d2fa8cabcfb")
+		(property "Reference" "#PWR01619"
+			(at 50.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100V_VCC"
+			(at 50.8 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"100V_VCC\""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa2d9509-489d-46c5-890a-5c0829bebda5")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01619")
 					(unit 1)
 				)
 			)
@@ -7242,6 +7527,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 38.1 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9bd7a44-8f4d-40eb-8701-0e3c1b0ca9cf")
+		(property "Reference" "#PWR01617"
+			(at 38.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC_MAIN"
+			(at 38.1 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6a2afbf-711a-4a7c-b00f-64120613c0a9")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01617")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 203.2 63.5 0)
 		(unit 1)
@@ -7407,7 +7770,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 101.6 50.8 0)
+		(at 114.3 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7418,7 +7781,7 @@
 		(fields_autoplaced yes)
 		(uuid "c09bdaed-e5a8-413c-b6cb-c068e19e9b82")
 		(property "Reference" "#PWR01605"
-			(at 101.6 54.61 0)
+			(at 118.11 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7429,7 +7792,7 @@
 			)
 		)
 		(property "Value" "DC_MAIN"
-			(at 101.6 45.72 0)
+			(at 113.03 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7439,7 +7802,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7450,7 +7813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +7824,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8197,6 +8560,84 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
 					(reference "#PWR01610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 190.5 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f659ee7f-18d4-4a06-8307-f4e2f649cbb2")
+		(property "Reference" "#PWR01620"
+			(at 190.5 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PULSER_100VN_PRE"
+			(at 190.5 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"PULSER_100VN_PRE\""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da56910f-190e-4b9c-83bb-b2fee79ecbaa")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/042a0157-c895-4fee-b312-8cb9bd0fcaa1"
+					(reference "#PWR01620")
 					(unit 1)
 				)
 			)

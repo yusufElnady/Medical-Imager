@@ -10358,7 +10358,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 233.68 0)
+		(at 114.3 252.73 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10370,7 +10370,7 @@
 		(fields_autoplaced yes)
 		(uuid "06e65def-2445-4a58-b773-ddd9af291222")
 		(property "Reference" "J214"
-			(at 115.57 233.6799 0)
+			(at 115.57 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10381,7 +10381,7 @@
 			)
 		)
 		(property "Value" "TX Connector 11"
-			(at 115.57 236.2199 0)
+			(at 115.57 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10392,7 +10392,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 233.68 0)
+			(at 114.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10403,7 +10403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 233.68 0)
+			(at 114.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10414,7 +10414,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 233.68 0)
+			(at 114.3 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10762,7 +10762,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 227.33 0)
+		(at 114.3 233.68 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10774,7 +10774,7 @@
 		(fields_autoplaced yes)
 		(uuid "12e1e49d-42e6-440c-ac95-399a87850e85")
 		(property "Reference" "J209"
-			(at 115.57 227.3299 0)
+			(at 115.57 233.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10785,7 +10785,7 @@
 			)
 		)
 		(property "Value" "TX Connector 10"
-			(at 115.57 229.8699 0)
+			(at 115.57 236.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10796,7 +10796,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 227.33 0)
+			(at 114.3 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10807,7 +10807,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 227.33 0)
+			(at 114.3 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10818,7 +10818,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 227.33 0)
+			(at 114.3 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11328,7 +11328,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 246.38 0)
+		(at 114.3 240.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11340,7 +11340,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ccaecd3-97b4-479d-ac67-a1c575221020")
 		(property "Reference" "J215"
-			(at 115.57 246.3799 0)
+			(at 115.57 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11351,7 +11351,7 @@
 			)
 		)
 		(property "Value" "TX Connector 13"
-			(at 115.57 248.9199 0)
+			(at 115.57 242.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11362,7 +11362,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 246.38 0)
+			(at 114.3 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11373,7 +11373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 246.38 0)
+			(at 114.3 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11384,7 +11384,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 246.38 0)
+			(at 114.3 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15654,7 +15654,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 259.08 0)
+		(at 114.3 265.43 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -15666,7 +15666,7 @@
 		(fields_autoplaced yes)
 		(uuid "b7a06dbe-ebcf-4f4a-ace1-a3fc01fe0686")
 		(property "Reference" "J216"
-			(at 115.57 259.0799 0)
+			(at 115.57 265.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15677,7 +15677,7 @@
 			)
 		)
 		(property "Value" "TX Connector 15"
-			(at 115.57 261.6199 0)
+			(at 115.57 267.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15688,7 +15688,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 259.08 0)
+			(at 114.3 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15699,7 +15699,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 259.08 0)
+			(at 114.3 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15710,7 +15710,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 259.08 0)
+			(at 114.3 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15815,7 +15815,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 220.98 0)
+		(at 114.3 227.33 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -15827,7 +15827,7 @@
 		(fields_autoplaced yes)
 		(uuid "b86ba4d6-f865-4d01-a680-37a881236605")
 		(property "Reference" "J213"
-			(at 115.57 220.9799 0)
+			(at 115.57 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15838,7 +15838,7 @@
 			)
 		)
 		(property "Value" "TX Connector 9"
-			(at 115.57 223.5199 0)
+			(at 115.57 229.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15849,7 +15849,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 220.98 0)
+			(at 114.3 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15860,7 +15860,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 220.98 0)
+			(at 114.3 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +15871,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 220.98 0)
+			(at 114.3 227.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17101,7 +17101,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 265.43 0)
+		(at 114.3 246.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17113,7 +17113,7 @@
 		(fields_autoplaced yes)
 		(uuid "e102c3f6-931a-4d27-b624-e97bb99766e5")
 		(property "Reference" "J212"
-			(at 115.57 265.4299 0)
+			(at 115.57 246.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17124,7 +17124,7 @@
 			)
 		)
 		(property "Value" "TX Connector 16"
-			(at 115.57 267.9699 0)
+			(at 115.57 248.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17135,7 +17135,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 265.43 0)
+			(at 114.3 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17146,7 +17146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 265.43 0)
+			(at 114.3 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17157,7 +17157,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 265.43 0)
+			(at 114.3 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17262,7 +17262,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 252.73 0)
+		(at 114.3 259.08 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17274,7 +17274,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2eee92e-f386-499f-b69f-a4c40d882640")
 		(property "Reference" "J211"
-			(at 115.57 252.7299 0)
+			(at 115.57 259.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17285,7 +17285,7 @@
 			)
 		)
 		(property "Value" "TX Connector 14"
-			(at 115.57 255.2699 0)
+			(at 115.57 261.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17296,7 +17296,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 252.73 0)
+			(at 114.3 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17307,7 +17307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 252.73 0)
+			(at 114.3 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17318,7 +17318,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 252.73 0)
+			(at 114.3 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17501,7 +17501,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 114.3 240.03 0)
+		(at 114.3 220.98 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -17513,7 +17513,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed174f04-e5cb-4d42-a480-b3a8805f4254")
 		(property "Reference" "J210"
-			(at 115.57 240.0299 0)
+			(at 115.57 220.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17524,7 +17524,7 @@
 			)
 		)
 		(property "Value" "TX Connector 12"
-			(at 115.57 242.5699 0)
+			(at 115.57 223.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17535,7 +17535,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 240.03 0)
+			(at 114.3 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17546,7 +17546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 240.03 0)
+			(at 114.3 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17557,7 +17557,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 114.3 240.03 0)
+			(at 114.3 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

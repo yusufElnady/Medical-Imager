@@ -1,0 +1,11 @@
+(version 1)
+
+(rule "Reduced clearance in low_clearance area"
+    (condition "A.insideArea('low_clearance') && !(A.Type == 'Zone' && A.NetName == 'GND') && !(B.Type == 'Zone' && B.NetName == 'GND')")
+    (constraint clearance (min 0.125mm))
+)
+
+(rule "Reduced clearance for Via-to-Via in low_clearance"
+    (condition "A.Type == 'Via' && B.Type == 'Via' && A.enclosedByArea('low_clearance')")
+    (constraint clearance (min 0.125mm))
+)

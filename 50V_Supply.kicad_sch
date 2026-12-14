@@ -2009,6 +2009,16 @@
 		)
 		(uuid "13e5aa1f-19e0-498c-accc-b386dd31107b")
 	)
+	(text "For balancing"
+		(exclude_from_sim no)
+		(at 191.008 143.764 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "48db0d71-0cad-4d02-ab65-4362d6036164")
+	)
 	(text "F_switching = 150 KHz"
 		(exclude_from_sim no)
 		(at 29.21 27.94 0)
@@ -2136,22 +2146,10 @@
 		(uuid "260b3c69-ecc2-47f5-863a-154d59c0e584")
 	)
 	(junction
-		(at 101.6 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2bab21ec-5694-45aa-a1f0-00a5fccca0de")
-	)
-	(junction
 		(at 95.25 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2bc9380c-4834-4f9f-8744-c89cdf1d0a76")
-	)
-	(junction
-		(at 50.8 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3360a7e6-c903-4a0c-bd4e-02c8b8762616")
 	)
 	(junction
 		(at 50.8 114.3)
@@ -2224,12 +2222,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cec1e1a6-cb25-4ff9-9aa6-aad5944c9d30")
-	)
-	(junction
-		(at 101.6 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e11ca17a-f83e-4d10-9280-4cc96a8c3312")
 	)
 	(junction
 		(at 228.6 82.55)
@@ -2409,16 +2401,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 57.15) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2547e2ab-2280-4b53-90b3-530ebc583097")
-	)
-	(wire
-		(pts
 			(xy 50.8 124.46) (xy 50.8 127)
 		)
 		(stroke
@@ -2509,16 +2491,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 78.74) (xy 109.22 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3308ddc3-0c97-4825-9693-4c01be352301")
-	)
-	(wire
-		(pts
 			(xy 101.6 111.76) (xy 101.6 116.84)
 		)
 		(stroke
@@ -2569,16 +2541,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 81.28) (xy 101.6 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ef4fc62-7d4e-4362-83fa-45e0c6e0ace3")
-	)
-	(wire
-		(pts
 			(xy 171.45 130.81) (xy 171.45 133.35)
 		)
 		(stroke
@@ -2616,16 +2578,6 @@
 			(type default)
 		)
 		(uuid "48a303cb-fed7-43ec-9b72-6d6311713931")
-	)
-	(wire
-		(pts
-			(xy 38.1 78.74) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b7d7302-c9b6-4426-b265-018916444066")
 	)
 	(wire
 		(pts
@@ -2669,6 +2621,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 78.74) (xy 109.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58dd3fd4-03ae-409e-bdbf-806150670516")
+	)
+	(wire
+		(pts
 			(xy 171.45 57.15) (xy 171.45 63.5)
 		)
 		(stroke
@@ -2676,6 +2638,16 @@
 			(type default)
 		)
 		(uuid "59f68824-61e9-45c8-bacf-4467e248807b")
+	)
+	(wire
+		(pts
+			(xy 190.5 130.81) (xy 190.5 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd0aabf-52b3-47fc-a8c4-f16dd9204328")
 	)
 	(wire
 		(pts
@@ -2756,16 +2728,6 @@
 			(type default)
 		)
 		(uuid "74847368-52d2-45a6-833e-6a9f7f51eaa3")
-	)
-	(wire
-		(pts
-			(xy 101.6 57.15) (xy 101.6 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7486fe19-3660-4b74-92ec-b1b2f7c9aab9")
 	)
 	(wire
 		(pts
@@ -2969,16 +2931,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 81.28) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f23c39b-10af-4d4d-9f4f-ef2f0cd66d15")
-	)
-	(wire
-		(pts
 			(xy 228.6 57.15) (xy 237.49 57.15)
 		)
 		(stroke
@@ -2989,7 +2941,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 85.09) (xy 38.1 78.74)
+			(xy 38.1 85.09) (xy 38.1 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3199,6 +3151,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 120.65) (xy 190.5 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12080f0-ba01-4b02-9986-d55c24e30112")
+	)
+	(wire
+		(pts
 			(xy 254 99.06) (xy 254 107.95)
 		)
 		(stroke
@@ -3209,7 +3171,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 85.09) (xy 50.8 78.74)
+			(xy 50.8 85.09) (xy 50.8 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3239,7 +3201,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 57.15) (xy 123.19 57.15)
+			(xy 114.3 57.15) (xy 123.19 57.15)
 		)
 		(stroke
 			(width 0)
@@ -3316,6 +3278,16 @@
 			(type default)
 		)
 		(uuid "fa41c45a-6045-4204-9ebe-5d59e9c3fbab")
+	)
+	(wire
+		(pts
+			(xy 101.6 81.28) (xy 109.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fded36a4-ea71-4ba2-bfc5-e8d00c8610e5")
 	)
 	(image
 		(at 29.972 49.022)
@@ -3649,85 +3621,211 @@
 		)
 	)
 	(image
-		(at 88.9 82.55)
-		(uuid "3e404e51-dad9-4ac6-af5c-d66bc6a71d96")
-		(data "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"
-			"+SR9eTHEAAAAAElFTkSuQmCC"
+		(at 229.87 125.476)
+		(uuid "5d390190-806e-456d-b460-6dc483fe0f55")
+		(data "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"
 		)
 	)
 	(image
@@ -4910,6 +5008,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 190.5 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c514f87-58d8-43dc-9c11-99ca90ffc508")
+		(property "Reference" "R1407"
+			(at 193.04 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "51K"
+			(at 193.04 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 191.516 127.254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "51K 0402 0.1% 25ppm"
+			(at 190.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdedb6a4-c597-4701-991d-b1e16ee0eac5")
+		)
+		(pin "2"
+			(uuid "fa0e2d75-da80-4653-b0a0-6503408e9c03")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "R1407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 190.5 57.15 90)
 		(unit 1)
@@ -4984,6 +5164,84 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
 					(reference "C1406")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 101.6 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "303628e9-2520-4fe6-b62e-5411da812ff7")
+		(property "Reference" "#PWR01408"
+			(at 105.41 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC_MAIN"
+			(at 100.33 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
+			(at 101.6 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0a39fa9-f386-4951-948f-b342141f7c5e")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01408")
 					(unit 1)
 				)
 			)
@@ -5342,88 +5600,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 50.8 88.9 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38c71478-9d27-487d-8ad5-aaa1e32b390b")
-		(property "Reference" "C1402"
-			(at 46.99 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 46.99 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 49.8348 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 0805 50V"
-			(at 50.8 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "96344e54-ce9f-40b5-bd2d-9a3041b93c1b")
-		)
-		(pin "2"
-			(uuid "4f89146c-528e-47e1-89ad-40fbe9259e46")
-		)
-		(instances
-			(project "MedicalImager"
-				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
-					(reference "C1402")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 63.5 114.3 0)
 		(unit 1)
@@ -5528,7 +5704,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10nF"
 			(at 34.29 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +5715,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 37.1348 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5561,7 +5737,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 0805 50V"
+		(property "Description" "10nF 0402 50V"
 			(at 38.1 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6546,7 +6722,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 101.6 50.8 0)
+		(at 114.3 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6557,7 +6733,7 @@
 		(fields_autoplaced yes)
 		(uuid "87366611-bb7c-4b8d-ab8d-dfda719182bd")
 		(property "Reference" "#PWR01405"
-			(at 101.6 54.61 0)
+			(at 118.11 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6568,7 +6744,7 @@
 			)
 		)
 		(property "Value" "DC_MAIN"
-			(at 101.6 45.72 0)
+			(at 113.03 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6578,7 +6754,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6589,7 +6765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6600,7 +6776,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
-			(at 101.6 50.8 0)
+			(at 114.3 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7025,6 +7201,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 190.5 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d60bf70-1a3b-4814-8474-b0921f82ca6f")
+		(property "Reference" "#PWR01420"
+			(at 190.5 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PULSER_50VN_PRE"
+			(at 190.5 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"PULSER_50VN_PRE\""
+			(at 190.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2c54c0e-1b98-4675-b52f-728bd278bdee")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01420")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 254 69.85 0)
 		(unit 1)
@@ -7100,6 +7354,245 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
 					(reference "C1410")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 101.6 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a74495b2-1413-4067-ab2f-501c9c5da5a9")
+		(property "Reference" "#PWR01418"
+			(at 105.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "50V_VCC"
+			(at 97.79 81.2799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"50V_VCC\""
+			(at 101.6 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ad06240-aa2c-4903-99a3-bd31f253155f")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01418")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 50.8 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab843470-990d-49df-9e3b-6ae3b9580240")
+		(property "Reference" "#PWR01419"
+			(at 50.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "50V_VCC"
+			(at 50.8 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"50V_VCC\""
+			(at 50.8 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67faa46a-fcfa-4c4a-aa97-6b17fd4318f5")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01419")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae4b9332-0484-44b9-aea8-741dd5cf1392")
+		(property "Reference" "C1402"
+			(at 46.99 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 46.99 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 49.8348 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF 0402 50V"
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3d33556-56eb-4ec9-bce2-68c7f894dee4")
+		)
+		(pin "2"
+			(uuid "7546da77-ce1c-4e38-ba7f-b8be120c96a5")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "C1402")
 					(unit 1)
 				)
 			)
@@ -7822,6 +8315,162 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
 					(reference "L1404")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 38.1 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e40a2881-3c12-4425-b751-000579c532c6")
+		(property "Reference" "#PWR01417"
+			(at 38.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC_MAIN"
+			(at 38.1 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
+			(at 38.1 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a80f47fd-e68a-4732-b793-942a0aa4c36b")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01417")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 190.5 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee380bff-2e8b-41c4-ada4-1001fe360c9b")
+		(property "Reference" "#PWR01421"
+			(at 190.5 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8441d36d-3f23-4d34-94cb-dae94b983bb8")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "#PWR01421")
 					(unit 1)
 				)
 			)
