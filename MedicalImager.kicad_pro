@@ -60,9 +60,9 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.2,
+          "min_clearance": 0.125,
           "min_island_area": 10.0,
-          "min_thickness": 0.2,
+          "min_thickness": 0.3,
           "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -547,7 +547,7 @@
         "diff_pair_gap": 0.15,
         "name": "AFE_OUTPUTS",
         "pcb_color": "rgb(255, 235, 3)",
-        "priority": 6,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.192,
         "tuning_profile": "Internal Coplanar Single Ended",
@@ -560,7 +560,7 @@
         "diff_pair_width": 0.1207,
         "name": "CLOCKS",
         "pcb_color": "rgb(52, 255, 255)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1207,
         "tuning_profile": "External Coplanar Differential pair",
@@ -571,7 +571,7 @@
         "clearance": 0.8,
         "name": "HV_LINES",
         "pcb_color": "rgb(255, 139, 191)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3487,
         "tuning_profile": "",
@@ -579,12 +579,20 @@
         "via_drill": 0.2
       },
       {
+        "clearance": 0.4,
+        "name": "HV_POWER",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
         "clearance": 0.125,
         "diff_pair_gap": 0.125,
         "diff_pair_width": 0.1207,
         "name": "SPI DIFF LINES",
         "pcb_color": "rgb(241, 53, 255)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1207,
         "tuning_profile": "Internal Coplanar Differential Pair",
@@ -596,7 +604,7 @@
         "diff_pair_gap": 0.15,
         "name": "TR_OUTPUTS",
         "pcb_color": "rgb(65, 255, 18)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2631,
         "tuning_profile": "External Coplanar Single Ended",
@@ -607,7 +615,7 @@
         "clearance": 0.125,
         "name": "USB_DATA",
         "pcb_color": "rgb(21, 32, 255)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2347,
         "tuning_profile": "Internal Single Ended",
@@ -620,7 +628,7 @@
         "diff_pair_width": 0.2,
         "name": "USB_DP",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": ""
@@ -675,6 +683,14 @@
       {
         "netclass": "HV_LINES",
         "pattern": "*PULSER_OUT*"
+      },
+      {
+        "netclass": "HV_POWER",
+        "pattern": "*PULSER_100*"
+      },
+      {
+        "netclass": "HV_POWER",
+        "pattern": "*PULSER_50*"
       }
     ]
   },
@@ -1029,7 +1045,7 @@
         "uuid": "99848109-7be9-4113-bc9c-faf6c2acfe0b"
       }
     ],
-    "used_designators": "D1-21,D401-413,D601-604,D701-704,D801-804,D901-904,D1401-1402,D1601-1602,U1-32,U201,U301-302,U401-410,U601,U701,U801,U901,U1001-1005,U1101-1102,U1301,U1401,U1501-1502,U1601,U1701,U1801-1802,U1901-1902,U2001-2002,C1-262,C301-327,C401-423,C501-521,C601-628,C701-728,C801-828,C901-928,C1001-1020,C1101-1106,C1301-1307,C1401-1411,C1501-1506,C1601-1611,C1701-1707,C1801-1806,C1901-1915,C2001-2015,F1,F401,F1001,Q1-3,Q401,Q1001-1002,Q1401,Q1601-1602,T1-8,Y1-4,Y301,Y1001-1002,#PWR1-359,#PWR401-499,#PWR501-535,#PWR601-617,#PWR701-717,#PWR801-817,#PWR901-917,#PWR1001-1067,#PWR1101-1105,#PWR1301-1305,#PWR1401-1421,#PWR1501-1505,#PWR1601-1621,#PWR1701-1705,#PWR1801-1805,#PWR1901-1910,#PWR2001-2010,CR1,CR1401-1402,CR1601-1602,FB1-9,FB401-408,L1-19,L401,L1101,L1301,L1401-1405,L1501,L1601-1605,L1701,L1801,L1901-1902,L2001-2002,J1-7,J201-216,J401,J501-503,J1001-1006,IC1,IC401-402,JP1-18,JP401-409,JP501-504,JP1001,JP1401-1402,JP1601-1602,R1-111,R116-119,R201-207,R301-306,R401-423,R501,R601-609,R701-709,R801-809,R901-909,R1001-1009,R1101-1103,R1301-1303,R1401-1407,R1501-1503,R1601-1608,R1701-1703,R1801-1803,R1901-1908,R2001-2008,SW1-2,SW501",
+    "used_designators": "FB1-9,FB401-408,L1-19,L401,L1101,L1301,L1401-1405,L1501,L1601-1605,L1701,L1801,L1901-1902,L2001-2002,CR1,CR1401-1402,CR1601-1602,IC1,IC401-402,J1-7,J201-216,J401,J501-503,J1001-1006,SW1-2,SW501,R1-111,R116-119,R201-207,R301-306,R401-423,R501,R601-609,R701-709,R801-809,R901-909,R1001-1009,R1101-1103,R1301-1303,R1401-1407,R1501-1503,R1601-1608,R1701-1703,R1801-1803,R1901-1908,R2001-2008,JP1-18,JP401-409,JP501-504,JP1001,JP1401-1402,JP1601-1602,C1-262,C301-327,C401-423,C501-521,C601-628,C701-728,C801-828,C901-928,C1001-1020,C1101-1106,C1301-1307,C1401-1411,C1501-1506,C1601-1611,C1701-1707,C1801-1806,C1901-1915,C2001-2015,D1-21,D401-413,D601-604,D701-704,D801-804,D901-904,D1401-1402,D1601-1602,U1-32,U201,U301-302,U401-410,U601,U701,U801,U901,U1001-1005,U1101-1102,U1301,U1401,U1501-1502,U1601,U1701,U1801-1802,U1901-1902,U2001-2002,F1,F401,F1001,Q1-3,Q401,Q1001-1002,Q1401,Q1601-1602,T1-8,Y1-4,Y301,Y1001-1002,#PWR1-359,#PWR401-499,#PWR501-535,#PWR601-617,#PWR701-717,#PWR801-817,#PWR901-917,#PWR1001-1067,#PWR1101-1105,#PWR1301-1305,#PWR1401-1421,#PWR1501-1505,#PWR1601-1621,#PWR1701-1705,#PWR1801-1805,#PWR1901-1910,#PWR2001-2010",
     "variants": []
   },
   "sheets": [

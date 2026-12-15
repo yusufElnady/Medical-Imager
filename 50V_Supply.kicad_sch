@@ -2029,6 +2029,16 @@
 		)
 		(uuid "83f6d605-ddad-462e-a24b-f5bad07ed1ec")
 	)
+	(text "250V becuase the voltage across\nthe cap can reach 75V, so cap \nrating should be 150V but the \nnearest value is 250V"
+		(exclude_from_sim no)
+		(at 189.23 89.916 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+		(uuid "9a75ef9a-8adf-4c4d-bed4-06e1b1bd2512")
+	)
 	(text "R_fbt = 99k/49 (approx. 100k/49.9)\nR_fbb = 1k"
 		(exclude_from_sim no)
 		(at 42.926 65.532 0)
@@ -5041,7 +5051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 191.516 127.254 90)
 			(hide yes)
 			(show_name no)
@@ -5063,7 +5073,7 @@
 				)
 			)
 		)
-		(property "Description" "51K 0402 0.1% 25ppm"
+		(property "Description" "51K 0805"
 			(at 190.5 127 0)
 			(hide yes)
 			(show_name no)
@@ -6900,7 +6910,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 100v"
+		(property "Value" "2.2uF 250v"
 			(at 190.5 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6910,7 +6920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
 			(at 194.31 81.5848 0)
 			(hide yes)
 			(show_name no)
@@ -6932,7 +6942,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF 0805 250V"
+		(property "Description" "2.2uF 2220 250V"
 			(at 190.5 82.55 0)
 			(hide yes)
 			(show_name no)

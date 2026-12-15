@@ -4399,7 +4399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 191.516 127.254 90)
 			(hide yes)
 			(show_name no)
@@ -4421,7 +4421,7 @@
 				)
 			)
 		)
-		(property "Description" "100K 0402 0.1% <=25ppm"
+		(property "Description" "100K 0805"
 			(at 190.5 127 0)
 			(hide yes)
 			(show_name no)

@@ -9,3 +9,13 @@
     (condition "A.Type == 'Via' && B.Type == 'Via' && A.enclosedByArea('low_clearance')")
     (constraint clearance (min 0.125mm))
 )
+
+(rule "Exempt PULSER_100VN from tight clearance"
+	(condition "(A.Type == 'Zone' && A.NetName == 'PULSER_100VN')")
+	(constraint clearance (min 0.2mm))
+)
+
+(rule "Exempt pulser jumpers from tight clearance"
+	(condition "(A.Reference == 'JP*' && A.Reference == 'JP*')")
+	(constraint clearance (min 0.2mm))
+)
