@@ -2156,6 +2156,12 @@
 		(uuid "260b3c69-ecc2-47f5-863a-154d59c0e584")
 	)
 	(junction
+		(at 38.1 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26b36bb8-648e-40f1-a426-cced2bd43f48")
+	)
+	(junction
 		(at 95.25 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2172,6 +2178,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78a79c37-a954-400a-96be-8bf628d3a6cd")
+	)
+	(junction
+		(at 38.1 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a4a79ca-3c09-4b2d-b8d4-69add7da7026")
 	)
 	(junction
 		(at 171.45 133.35)
@@ -2308,6 +2320,16 @@
 			(type default)
 		)
 		(uuid "07966e14-225a-47f7-90bb-bd3f66f09a01")
+	)
+	(wire
+		(pts
+			(xy 25.4 92.71) (xy 25.4 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f6fbb0-5bda-4880-92ab-f2011d780b22")
 	)
 	(wire
 		(pts
@@ -2558,6 +2580,16 @@
 			(type default)
 		)
 		(uuid "4198ab10-d26e-4727-8727-805349e84494")
+	)
+	(wire
+		(pts
+			(xy 25.4 82.55) (xy 38.1 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4434a6df-45ba-4778-a7a7-9d95fc8fac58")
 	)
 	(wire
 		(pts
@@ -2861,6 +2893,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 85.09) (xy 25.4 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c6e7f9-b7f8-45fd-b2fc-1774528cf484")
+	)
+	(wire
+		(pts
 			(xy 171.45 120.65) (xy 171.45 123.19)
 		)
 		(stroke
@@ -3011,6 +3053,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 95.25) (xy 38.1 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bde16827-524a-4efb-9124-599bd629339e")
+	)
+	(wire
+		(pts
 			(xy 144.78 88.9) (xy 160.02 88.9)
 		)
 		(stroke
@@ -3101,6 +3153,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 82.55) (xy 38.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3ab2599-4993-4d0f-a376-297546062b28")
+	)
+	(wire
+		(pts
 			(xy 166.37 83.82) (xy 166.37 95.25)
 		)
 		(stroke
@@ -3138,6 +3200,16 @@
 			(type default)
 		)
 		(uuid "d899b4fa-21bd-458b-9709-925c353ab402")
+	)
+	(wire
+		(pts
+			(xy 38.1 95.25) (xy 38.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da243e4e-e539-4be9-82bc-5f1ffc850dcc")
 	)
 	(wire
 		(pts
@@ -4863,7 +4935,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 95.25 0)
+		(at 38.1 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4874,7 +4946,7 @@
 		(fields_autoplaced yes)
 		(uuid "141252a7-0dee-4726-963a-57ee15f2c66b")
 		(property "Reference" "#PWR01401"
-			(at 38.1 101.6 0)
+			(at 38.1 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,7 +4957,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 100.33 0)
+			(at 38.1 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4895,7 +4967,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 95.25 0)
+			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,7 +4978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 95.25 0)
+			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,7 +4989,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 95.25 0)
+			(at 38.1 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5094,6 +5166,88 @@
 			(project "MedicalImager"
 				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
 					(reference "R1407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 25.4 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2858b121-a3ed-4b74-a1a6-b3915ad56a00")
+		(property "Reference" "C1412"
+			(at 21.59 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 21.59 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 24.4348 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 50v 0805"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8dfacbef-73d4-434f-bdcd-19d7d0453699")
+		)
+		(pin "2"
+			(uuid "5c414223-00ef-459b-a0ad-366aaf44af53")
+		)
+		(instances
+			(project "MedicalImager"
+				(path "/99848109-7be9-4113-bc9c-faf6c2acfe0b/bd63d6e1-5dfb-4921-86f2-9a66ea07210d/e269633f-c26a-42b5-a12c-87dd41533928"
+					(reference "C1412")
 					(unit 1)
 				)
 			)
@@ -5291,7 +5445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 172.466 127.254 90)
 			(hide yes)
 			(show_name no)
@@ -5313,7 +5467,7 @@
 				)
 			)
 		)
-		(property "Description" "49.9K 0402 0.1% 25ppm"
+		(property "Description" "49.9K 0805 0.1% 25ppm"
 			(at 171.45 127 0)
 			(hide yes)
 			(show_name no)
@@ -7881,7 +8035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 172.466 139.954 90)
 			(hide yes)
 			(show_name no)
@@ -7903,7 +8057,7 @@
 				)
 			)
 		)
-		(property "Description" "1K 0402 0.1% <=25ppm"
+		(property "Description" "1K 0805 0.1% <=25ppm"
 			(at 171.45 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8332,7 +8486,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 38.1 82.55 0)
+		(at 38.1 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8343,7 +8497,7 @@
 		(fields_autoplaced yes)
 		(uuid "e40a2881-3c12-4425-b751-000579c532c6")
 		(property "Reference" "#PWR01417"
-			(at 38.1 86.36 0)
+			(at 38.1 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8354,7 +8508,7 @@
 			)
 		)
 		(property "Value" "DC_MAIN"
-			(at 38.1 77.47 0)
+			(at 38.1 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8364,7 +8518,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 82.55 0)
+			(at 38.1 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8375,7 +8529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 82.55 0)
+			(at 38.1 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8386,7 +8540,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"DC_MAIN\""
-			(at 38.1 82.55 0)
+			(at 38.1 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

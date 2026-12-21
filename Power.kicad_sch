@@ -16496,7 +16496,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF >10v 0805"
+		(property "Description" "10uF 50v 0805"
 			(at 35.56 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -24281,7 +24281,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF >10v 0805"
+		(property "Description" "10uF 50v 0805"
 			(at 24.13 76.2 0)
 			(hide yes)
 			(show_name no)
